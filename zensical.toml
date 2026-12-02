@@ -2,7 +2,7 @@
 site_name = "TestNdsmake"
 site_url = "https://richelbilderbeek.github.io/TestNdsmake/"
 repo_url = "https://github.com/richelbilderbeek/TestNdsmake"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
